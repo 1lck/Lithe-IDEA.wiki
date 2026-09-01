@@ -6,7 +6,9 @@
 ├── Rust Core    跨平台核心能力
 ├── Plugins      平台插件
 └── Shared       Contract / Fixtures
-</code></pre><h3>4. 再深入具体架构</h3><p>根据自己准备修改的部分选择阅读：</p><ul><li><p>[[macOS 服务边界]]</p></li><li><p>[[Rust Core 结构与注释规范]]</p></li><li><p>[[LSP 运行时归属与迁移]]</p></li><li><p>[[AI 协作规范与 Skills 体系]]</p></li></ul><hr><h2>🧭 按开发内容找文档</h2>
+</code></pre><h3>4. 再深入具体架构</h3><p>根据自己准备修改的部分选择阅读：</p><ul><li><p>[[macOS 服务边界]]</p></li><li><p>[[Rust Core 结构与注释规范]]</p></li><li><p>[[LSP 运行时归属与迁移]]</p></li><li><p>[[AI 协作规范与 Skills 体系]]</p></li></ul><hr>
+<h2>🧭 按开发内容找文档</h2>
+
 我想做什么 | 推荐阅读
 -- | --
 第一次了解 Lithe | [[项目速览]]
@@ -94,6 +96,7 @@ Lithe
 ---
 
 ## 🧭 按开发内容找文档
+
 
 | 我想做什么 | 推荐阅读 |
 | --- | --- |
