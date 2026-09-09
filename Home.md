@@ -14,5 +14,6 @@
 ## 了解项目与参与开发
 
 - [项目速览](https://github.com/1lck/Lithe-IDEA/wiki/项目速览)
+- [Windows ARM64 虚拟机：从环境安装到一键编译](https://github.com/1lck/Lithe-IDEA/wiki/Windows-ARM64-虚拟机从零安装到编译)
 - [开发文档导航](https://github.com/1lck/Lithe-IDEA/wiki/Lithe-Wiki)
 - [GitHub 仓库](https://github.com/1lck/Lithe-IDEA)
