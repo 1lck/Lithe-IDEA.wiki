@@ -15,5 +15,6 @@
 
 - [项目速览](https://github.com/1lck/Lithe-IDEA/wiki/项目速览)
 - [Windows ARM64 虚拟机：从环境安装到一键编译](https://github.com/1lck/Lithe-IDEA/wiki/Windows-ARM64-虚拟机从零安装到编译)
+- [关于 MacOS 上面使用 Windows 虚拟机编译时间过长的流程优化](https://github.com/1lck/Lithe-IDEA/wiki/关于-MacOS-上面使用-Windows-虚拟机编译时间过长的流程优化)
 - [开发文档导航](https://github.com/1lck/Lithe-IDEA/wiki/Lithe-Wiki)
 - [GitHub 仓库](https://github.com/1lck/Lithe-IDEA)
