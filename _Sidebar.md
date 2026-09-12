@@ -24,6 +24,15 @@
 
 - [[AI 协作规范与 Skills 体系]]
 
+### 🐞 Bug-Fix 知识库
+
+- [[Bug 修复根因与解决方案|Bug-Fix-Knowledge-Wiki]]
+- [[Git 与工作区状态|Git-Workspace-State]]
+- [[LSP、解析与边界|LSP-Indexing-Boundaries]]
+- [[性能与渲染|Performance-Rendering]]
+- [[原生 UI 与输入|Native-UI-Input]]
+- [[CI、进程与发布|CI-Release-Reliability]]
+
 ### 📖 其他
 
 - [[日志获取的方法]]
