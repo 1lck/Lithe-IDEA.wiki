@@ -3,6 +3,8 @@
 在 Mac 上开发 Lithe，需要验证 Windows 端功能时，经常会走一遍“同步源码到虚拟机 → 编译 Windows 版本 → 启动应用 → 复现问题”的流程。对于只想确认一个修复是否生效的场景，每轮都在虚拟机里完成产品构建，会拉长反馈周期。
 
 [PR #644：加速 macOS 打包并提供 CI 安装包下载](https://github.com/1lck/Lithe-IDEA/pull/644) 为此提供了一条更直接的路径：**由 GitHub Actions 构建完整测试包，开发者下载后在 Windows 虚拟机中安装、复现和验收。** 虚拟机仍然承担真实 Windows 环境的验证，本地编译留给需要反复修改代码、调试原生能力或验证 ARM64 的场景。
+<img width="1118" height="895" alt="image" src="https://github.com/user-attachments/assets/c0349f7a-412c-43bd-a7cc-00db4a2dc86f" />
+
 
 这次 PR 于 **2026 年 9 月 12 日合入 `preview`**，合并提交为 [`a92d3b4`](https://github.com/1lck/Lithe-IDEA/commit/a92d3b47102ff8c9e1eacea17144a7a071cbac9e)。下文按该提交的工作流说明；使用其他分支时，先确认其中已经包含这些改动。
 
